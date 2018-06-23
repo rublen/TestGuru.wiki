@@ -1,3 +1,6 @@
-Welcome to the TestGuru wiki!
+# TestGuru ER-diagram
 
-[TestGuru ER-diagram](https://drive.google.com/file/d/1CEM9v5U_ufj3TWQVoF3rpwy-GRWXeCv8/view?usp=sharing)
+
+![TestGuru ER-diagram](https://github.com/rublen/TestGuru/blob/master/app/assets/images/TestGuru.jpg)
+
+
