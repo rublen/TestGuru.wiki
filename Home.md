@@ -1,3 +1,3 @@
 Welcome to the TestGuru wiki!
 
-[TesrGuru ER-diagram](https://drive.google.com/file/d/1GmBdaPol178hLrfF8-vu--hotMrJFHqO/view?usp=sharing)
+[TesrGuru ER-diagram](https://drive.google.com/file/d/1CEM9v5U_ufj3TWQVoF3rpwy-GRWXeCv8/view?usp=sharing)
